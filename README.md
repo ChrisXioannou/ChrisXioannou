@@ -19,6 +19,7 @@
 ## 📈 Investing Projects: 
 - OpenInsider – Insider-trading signal scraper and analysis
   - [Inside Trading Alerts](https://github.com/ChrisXioannou/OpenInsider)
+    
 
 ## 📜 Certification
 - Certified Information Systems Security Professional
